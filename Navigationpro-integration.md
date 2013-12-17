@@ -15,7 +15,7 @@ Dropdown css styles: width: 600px;padding: 10px 0;
 ![Shop By menu with Root Category backend](https://i.cloudup.com/RsmeQTn9n1-3000x3000.png)
 
 ### Replace standard NavigationPro dropdown with EasyCatalogImages widget
-![Using EasycatalogImages widget as category dropdown](https://i.cloudup.com/vqPNBjIY46-3000x3000.png)
+![Using EasyCatalogImages widget as category dropdown](https://i.cloudup.com/vqPNBjIY46-3000x3000.png)
 
 1. Navigate to NavigationPro backend interface and select menu to edit
 2. Open "Dropdown columns" tab and change Mode to "Custom"
@@ -28,4 +28,4 @@ Show Detailed Configuration: Yes
 Css Styles:         padding: 10px 0;
  ```
 
-![Shop By menu with Root Category backend](https://i.cloudup.com/RsmeQTn9n1-3000x3000.png)
+![Using EasyCatalogImages widget as category dropdown backend](https://i.cloudup.com/QQnTsLoiHC-3000x3000.png)
