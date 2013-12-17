@@ -1,1 +1,1 @@
-Welcome to the easycatalogimg wiki!
+* [Using with NavigationPro](wiki/NavigationPro-integration)
