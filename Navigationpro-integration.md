@@ -25,7 +25,7 @@ Dropdown css styles: width: 600px;padding: 10px 0;
  ```
 Type:                Widget or Plain Html
 Content:             {{widget type="easycatalogimg/list" enabled_for_anchor="1" enabled_for_default="1" category_id="category/15" category_count="100" subcategory_count="5" column_count="4" show_image="1" image_width="120" image_height="120" template="tm/easycatalogimg/list.phtml"}}
-Width:             800
+Width:               800
 Show Detailed Configuration: Yes
 Css Styles:         padding: 10px 0;
  ```
