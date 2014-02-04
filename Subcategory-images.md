@@ -1,0 +1,41 @@
+1. Open ```app/design/frontend/base/default/template/tm/easycatalogimg/list.phtml``` and find the following lines:
+ ```php
+                    <li>
+                        <a href="<?php echo $_subcategory->getUrl() ?>"
+                            title="<?php echo $this->htmlEscape($_subcategory->getName())?>"
+                            class="category-name child-category"><?php
+                            echo $this->htmlEscape($_subcategory->getName());
+                        ?></a>
+                    </li>
+ ```
+
+2. Replace them with:
+ ```php
+                    <li>
+                        <a href="<?php echo $_subcategory->getUrl() ?>"
+                            title="<?php echo $this->htmlEscape($_subcategory->getName())?>"
+                            class="category-name child-category"
+                            ><img src="<?php echo Mage::helper('easycatalogimg/image')->resize($this->getImage($_subcategory), 60, 60) ?>"
+                                width="60"
+                                height="60"
+                                alt="<?php echo $this->htmlEscape($_subcategory->getName()) ?>"
+                            /><?php
+                            echo $this->htmlEscape($_subcategory->getName());
+                        ?></a>
+                    </li>
+ ```
+
+3. Save file and clear the cache.
+
+4. Add the css styles to your theme to make the images to look nice:
+
+ ```css
+ .easycatalogimg .list-subcategories li {
+      background: none !important;
+      padding: 0 !important;
+      line-height: 60px !important;
+ }
+ .easycatalogimg .list-subcategories li img {
+      margin-right: 4px !important;
+ }
+ ```
