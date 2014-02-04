@@ -1,3 +1,3 @@
 * [Widget and Block](wiki/Widget-and-Block)
 * [Using with NavigationPro](wiki/NavigationPro-integration)
-* [Adding image near every subcategory](wiki/Subcategory-images)
+* [Display images near subcategory links](wiki/Display-images-near-subcategory-links)
