@@ -19,7 +19,7 @@
  </block>
  ```
 
-* Php
+* Php code with all possible options
  ```php
  echo $this->getLayout()
       ->createBlock('easycatalogimg/list')
