@@ -35,6 +35,9 @@
       padding: 0 !important;
       line-height: 60px !important;
  }
+ .easycatalogimg .list-subcategories li a {
+      text-decoration: none !important;
+ }
  .easycatalogimg .list-subcategories li img {
       margin-right: 4px !important;
  }
