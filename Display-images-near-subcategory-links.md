@@ -27,7 +27,7 @@
 
 3. Save file and clear Magento cache at ```System > Cache Management```.
 
-4. Add the css styles to your theme to make the images to look nice:
+4. Add the css styles to your theme to make subcategory links look nice:
 
  ```css
  .easycatalogimg .list-subcategories li {
