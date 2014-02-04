@@ -13,6 +13,8 @@
       <action method="setEnabledForAnchor"><flag>1</flag></action>
       <action method="setEnabledForDefault"><flag>1</flag></action>
       <action method="setHideWhenFilterIsUsed"><flag>0</flag></action>
+      <action method="setCategoryToHide"><category>1,2,3</category></action>
+      <action method="setCategoryToShow"><category>4,5,6</category></action>
  </block>
  ```
 
@@ -30,6 +32,7 @@
       ->setImageWidth(200)
       ->setImageHeight(200)
       ->setHideWhenFilterIsUsed(false)
+      ->setCategoryToHide('1,2,3')
       ->toHtml();
  ```
 
