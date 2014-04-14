@@ -1,3 +1,5 @@
+![Images near subcategory links](https://i.cloudup.com/KZcvUg47g_-3000x3000.png)
+
 1. Open ```app/design/frontend/base/default/template/tm/easycatalogimg/list.phtml``` and find the following lines:
  ```php
                     <li>
