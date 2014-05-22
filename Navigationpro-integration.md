@@ -8,7 +8,7 @@
 
  ```
 Content:             <span class="nav-span">Shop By</span>
-Dropdown Content:    {{widget type="easycatalogimg/list" enabled_for_anchor="1" enabled_for_default="1" category_id="category/3" category_count="100" subcategory_count="5" column_count="3" show_image="1" image_width="200" image_height="200" template="tm/easycatalogimg/list.phtml" category_to_hide="35" hide_when_filter_is_used="0"}}
+Dropdown Content:    {{widget type="easycatalogimg/list" enabled_for_anchor="1" enabled_for_default="1" category_id="category/2" category_count="100" subcategory_count="5" column_count="6" show_image="1" image_width="200" image_height="200" template="tm/easycatalogimg/list.phtml"}}
 Sort Order:          -100
 Dropdown css styles: width: 960px;
 padding:             10px 0;
